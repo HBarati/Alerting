@@ -24,12 +24,12 @@
 
 | محصول | چه می‌کند | نسبت هشدار و اعلان |
 | --- | --- | --- |
-| Novu | لایهٔ عمومی اعلان: یک API برای ارسال از کانال‌های مختلف، صندوق اعلان درون‌برنامه‌ای، تنظیمات اعلان هر کاربر و ادغام چند اعلان در یک پیام. | در معرفی محصول هیچ مفهوم مخصوص هشدار (گروه‌بندی، خاموش‌کردن، وضعیت هشدار) نیامده است. فقط معرفی محصول در دسترس بود. |
+| Novu | لایهٔ عمومی اعلان. برنامهٔ فرستنده یک «رویداد» را با شناسهٔ گردش‌کار، فهرست گیرنده‌ها و محتوای پیام می‌فرستد. گیرنده یا یک مشترک با شناسهٔ پایدار است یا یک «موضوع» که گروهی از مشترک‌ها را زیر یک برچسب جمع می‌کند. هر کاربر می‌تواند کانال‌های دریافت را به‌صورت کلی یا برای هر گردش‌کار جدا تنظیم کند، مگر اینکه گردش‌کار «حیاتی» علامت خورده باشد که در آن صورت کاربر نمی‌تواند از آن انصراف دهد. صندوق اعلان درون‌برنامه‌ای امکان به‌تعویق‌انداختن اعلان را هم دارد. | در صفحه‌های خوانده‌شده هیچ مفهوم مخصوص هشدار (تشخیص تکراری، گروه‌بندی هشدار، خاموش‌کردن، وضعیت هشدار) نیامده است. اینکه چه کسی گیرنده است را برنامهٔ فرستنده تعیین می‌کند، نه خود Novu. |
 | Microsoft Fabric Activator | خودش تشخیص می‌دهد و خودش ایمیل و پیام Teams می‌فرستد. گیرنده را نویسندهٔ قاعده روی همان قاعده تعیین می‌کند. | برای ارسال‌های پیچیده‌تر کار را به ابزار پایین‌دستی (Power Automate) می‌سپارد. صندوق اعلان یا تنظیمات هر کاربر در صفحه‌های خوانده‌شده نبود. |
 | Grafana OnCall | هشدار را از منابع مختلف می‌گیرد، مسیریابی و گروه‌بندی می‌کند و طبق زنجیرهٔ ارجاع به افراد می‌رساند. | دو لایه در یک محصول: لایهٔ هشدار تعیین می‌کند چه کسی و چه زمانی خبردار شود، و «قاعده‌های اعلان» هر کاربر تعیین می‌کند از چه راهی. کاربران و دسترسی‌ها از پلتفرم می‌آیند. |
 | Apprise | فقط کتابخانهٔ ارسال به کانال‌های مختلف است. | نشان می‌دهد ارسال به کانال را می‌توان جدا از بقیه دید. |
 
-منابع: [Novu](https://github.com/novuhq/novu/blob/next/README.md) · [Fabric Activator، معرفی](https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/real-time-intelligence/data-activator/activator-introduction.md) · [Fabric Activator، ساخت قاعده](https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/real-time-intelligence/data-activator/activator-create-activators.md) · [Grafana OnCall، ورودی‌ها](https://github.com/grafana/oncall/blob/main/docs/sources/configure/integrations/_index.md) · [Grafana OnCall، اعلان](https://github.com/grafana/oncall/blob/main/docs/sources/manage/notify/_index.md) · [Apprise](https://github.com/caronc/apprise/blob/master/README.md)
+منابع: [Novu، معرفی](https://github.com/novuhq/novu/blob/next/README.md) · [Novu، ارسال رویداد](https://docs.novu.co/platform/concepts/trigger) · [Novu، مشترک](https://docs.novu.co/platform/concepts/subscribers) · [Novu، موضوع](https://docs.novu.co/platform/concepts/topics) · [Novu، تنظیمات اعلان](https://docs.novu.co/platform/concepts/preferences) · [Novu، به‌تعویق‌انداختن](https://docs.novu.co/platform/inbox/features/snooze) · [Fabric Activator، معرفی](https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/real-time-intelligence/data-activator/activator-introduction.md) · [Fabric Activator، ساخت قاعده](https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/real-time-intelligence/data-activator/activator-create-activators.md) · [Grafana OnCall، ورودی‌ها](https://github.com/grafana/oncall/blob/main/docs/sources/configure/integrations/_index.md) · [Grafana OnCall، اعلان](https://github.com/grafana/oncall/blob/main/docs/sources/manage/notify/_index.md) · [Apprise](https://github.com/caronc/apprise/blob/master/README.md)
 
 ## برداشت برای تصمیم ادغام
 
@@ -41,4 +41,4 @@
 
 ## محدودیت‌های این مطالعه
 
-برای Novu فقط معرفی محصول خوانده شد. تضمین تحویل در Grafana، تاریخچهٔ قابل پرس‌وجو در Alertmanager و صندوق اعلان در OnCall و Activator در مستندات خوانده‌شده پیدا نشد و این به معنای نبودنشان در محصول نیست. مستندات از شاخهٔ اصلی مخزن‌ها خوانده شده و تفاوت نسخه‌ها بررسی نشده است.
+برای Novu معرفی محصول و پنج صفحه از مستندات رسمی خوانده شد، نه همهٔ مستندات. تضمین تحویل در Grafana، تاریخچهٔ قابل پرس‌وجو در Alertmanager و صندوق اعلان در OnCall و Activator در مستندات خوانده‌شده پیدا نشد و این به معنای نبودنشان در محصول نیست. مستندات از شاخهٔ اصلی مخزن‌ها خوانده شده و تفاوت نسخه‌ها بررسی نشده است.
