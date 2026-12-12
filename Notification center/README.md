@@ -31,6 +31,7 @@ Notification center محل یکپارچه‌کنندهٔ اطلاع‌رسانی
 
 ## اسناد مرتبط
 
+- [مطالعهٔ تطبیقی Notification center](market-research.md)
 - [گذرگاه هشدار](../Alerting%20gateway/README.md)
 - [مطالعهٔ تطبیقی گذرگاه هشدار](../Alerting%20gateway/market-research.md)
 - [سند نیازمندی موتور هشدار بلادرنگ](../low%20latency%20Alerting%20Engine/PRD.md)
